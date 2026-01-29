@@ -1,0 +1,42 @@
+
+    ================================================================================
+    FINAL EVALUATION REPORT
+    ================================================================================
+    
+    Model: Challenging Multimodal Fake News Detection
+    Test Date: 2026-01-29 16:47:58
+    
+    PERFORMANCE SUMMARY:
+      Accuracy:     1.0000
+      Precision:    1.0000
+      Recall:       1.0000
+      F1-Score:     1.0000
+      ROC AUC:      1.0000
+      Specificity:  1.0000
+    
+    CONFUSION MATRIX:
+                Predicted
+                Real   Fake
+      Actual  Real     54      0
+              Fake      0     39
+    
+    TEST SET:
+      Total samples: 93
+      Real news:     54
+      Fake news:     39
+    
+    MODEL ARCHITECTURE:
+      Vocabulary size: 62
+      Feature dimensions: 221
+      Embedding dimension: 64
+      CNN filters: 50 (sizes 2,3,4)
+      Total parameters: ~84,000
+    
+    FILES GENERATED:
+      - outputs/plots/confusion_matrix_challenging.png
+      - outputs/plots/roc_curve_challenging.png
+      - outputs/plots/metrics_challenging.png
+      - outputs/plots/evaluation_results_challenging.json
+    
+    ================================================================================
+    

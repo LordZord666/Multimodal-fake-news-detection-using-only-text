@@ -1,0 +1,60 @@
+
+    ======================================================================
+    CHALLENGING MODEL TRAINING - COMPLETE SUMMARY
+    ======================================================================
+    
+    DATASET:
+      Training samples:      276
+      Validation samples:     92
+      Vocabulary size:        62
+      Feature dimensions:    221
+      Dataset type:         Challenging (patterns removed)
+    
+    CLASS DISTRIBUTION:
+      Training - Real:  162  Fake:  114
+      Validation - Real:   54  Fake:   38
+    
+    MODEL ARCHITECTURE:
+      Embedding dimension:  64
+      CNN filters:          50 each for sizes [2,3,4]
+      Total parameters:     84,292
+      Trainable parameters: 84,292
+    
+    TRAINING CONFIGURATION:
+      Batch size:           8
+      Learning rate:        0.0003
+      Weight decay:         0.05 (L2 regularization)
+      Dropout rates:        CNN: 0.3-0.5, FC: 0.3-0.4
+      Gradient clipping:    0.5
+      Optimizer:           AdamW
+      Scheduler:           Cosine Annealing
+    
+    TRAINING RESULTS:
+      Total epochs trained:  18
+      Final train accuracy: 1.0000
+      Final val accuracy:   1.0000
+      Best val accuracy:    1.0000
+      Early stopping:      Yes
+    
+    REGULARIZATION TECHNIQUES APPLIED:
+      • Heavy weight decay (0.05)
+      • Multiple dropout layers
+      • Batch normalization
+      • Gradient clipping
+      • Small model architecture
+      • Text augmentation
+      • Character n-grams features
+      • Class weighting for imbalance
+      • Cosine annealing LR scheduler
+    
+    FILES SAVED (NEW FORMAT):
+      Model weights:        outputs/models/model_weights_challenging.pth
+      Final weights:        outputs/models/final_model_weights_challenging.pth
+      TF-IDF vectorizer:    outputs/models/tfidf_vectorizer_challenging.pkl
+      Final vectorizer:     outputs/models/final_tfidf_vectorizer_challenging.pkl
+      Checkpoint data:      outputs/models/checkpoint_data_challenging.pkl
+      Final checkpoint:     outputs/models/final_checkpoint_data_challenging.pkl
+      Training plot:        outputs/plots/training_history_challenging.png
+    
+    ======================================================================
+    

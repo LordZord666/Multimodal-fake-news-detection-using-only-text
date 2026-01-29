@@ -1,0 +1,94 @@
+clean_title,2_way_label,6_way_label,3_way_label,id,subreddit,score,num_comments,upvote_ratio,domain,created_utc,source
+Study shows tech progress,0,4,0,post_test_0000,politics,806,129,0.85,nytimes.com,1624880240,train
+Analysis of market data,0,0,0,post_test_0001,worldnews,195,5,0.62,bbc.com,1616213550,train
+Experts discuss health implications,0,4,0,post_test_0002,news,46,93,0.9,nytimes.com,1632754379,train
+Experts discuss internet implications,0,5,0,post_test_0003,politics,897,34,0.72,bbc.com,1637271815,train
+Analysis of health results,0,0,0,post_test_0004,politics,953,144,0.64,reuters.com,1627568813,train
+Experts discuss government implications,0,4,0,post_test_0005,worldnews,647,108,0.73,nytimes.com,1617774590,train
+SECRET: market HOAX UNCOVERED,1,1,1,post_test_0006,politics,440,96,0.85,reuters.com,1617013174,train
+SHOCKING: covid THREAT REVEALED,1,3,1,post_test_0007,politics,346,16,0.81,reuters.com,1640069483,train
+Experts discuss covid effects,0,5,0,post_test_0008,news,286,133,0.86,bbc.com,1638522635,train
+Study shows health improvements,0,4,0,post_test_0009,worldnews,364,153,0.77,nytimes.com,1630183624,train
+Research indicates research findings,0,0,0,post_test_0010,worldnews,496,46,0.63,reuters.com,1633778951,train
+Study shows government progress,0,4,0,post_test_0011,worldnews,151,107,0.64,bbc.com,1618847362,train
+Report on company changes,0,4,0,post_test_0012,news,225,152,0.86,reuters.com,1622957127,train
+Report on trade trends,0,4,0,post_test_0013,news,217,168,0.67,reuters.com,1634770295,train
+Experts discuss company consequences,0,0,0,post_test_0014,politics,195,147,0.84,bbc.com,1617986371,train
+SECRET: company HOAX UNCOVERED,1,3,1,post_test_0015,politics,982,25,0.66,bbc.com,1630663452,train
+Research indicates tech advances,0,4,0,post_test_0016,worldnews,427,48,0.93,nytimes.com,1623850434,train
+ALERT: vaccine WARNING,1,1,1,post_test_0017,worldnews,13,83,0.81,bbc.com,1625289360,train
+Research indicates election advances,0,4,0,post_test_0018,politics,776,2,0.79,bbc.com,1620709317,train
+Analysis of trade data,0,5,0,post_test_0019,worldnews,943,86,0.88,bbc.com,1629015915,train
+EXCLUSIVE: policy REALITY THEY DON'T WANT YOU TO KNOW,1,3,1,post_test_0020,worldnews,456,82,0.66,nytimes.com,1627487048,train
+BREAKING: VACCINE SCANDAL EXPOSED!,1,3,1,post_test_0021,news,955,86,0.78,reuters.com,1627201604,train
+Analysis of research data,0,5,0,post_test_0022,worldnews,734,69,0.91,nytimes.com,1614278275,train
+Analysis of stock data,0,4,0,post_test_0023,politics,669,81,0.81,reuters.com,1635521840,train
+ALERT: phone EMERGENCY,1,3,1,post_test_0024,news,739,93,0.71,reuters.com,1615826912,train
+Research indicates computer advances,0,4,0,post_test_0025,worldnews,972,106,0.61,bbc.com,1611785333,train
+Experts discuss phone effects,0,5,0,post_test_0026,news,475,8,0.89,bbc.com,1615358085,train
+Study shows company improvements,0,0,0,post_test_0027,news,653,52,0.7,reuters.com,1625280333,train
+Experts discuss economy implications,0,4,0,post_test_0028,worldnews,987,196,0.6,reuters.com,1618495149,train
+Analysis of internet results,0,4,0,post_test_0029,news,638,163,0.73,reuters.com,1620503790,train
+Research indicates internet findings,0,0,0,post_test_0030,news,827,119,0.84,reuters.com,1621874198,train
+Study shows treatment improvements,0,5,0,post_test_0031,news,600,17,0.81,reuters.com,1622428005,train
+Study shows vaccine progress,0,5,0,post_test_0032,worldnews,244,79,0.94,reuters.com,1618774023,train
+Report on congress patterns,0,4,0,post_test_0033,worldnews,128,159,0.78,reuters.com,1628943600,train
+Research indicates trade findings,0,5,0,post_test_0034,politics,766,8,0.69,bbc.com,1632243925,train
+BREAKING: COMPUTER COVER-UP EXPOSED!,1,2,1,post_test_0035,news,78,58,0.86,nytimes.com,1640898938,train
+Analysis of covid results,0,5,0,post_test_0036,politics,712,27,0.71,reuters.com,1622535926,train
+Research indicates tech developments,0,0,0,post_test_0037,worldnews,820,192,0.61,nytimes.com,1634139818,train
+BREAKING: VACCINE CONSPIRACY EXPOSED!,1,3,1,post_test_0038,worldnews,109,191,0.7,bbc.com,1630486583,train
+Analysis of research results,0,0,0,post_test_0039,politics,450,155,0.77,bbc.com,1632645345,train
+SECRET: ai HOAX UNCOVERED,1,3,1,post_test_0040,worldnews,963,90,0.93,reuters.com,1627091157,train
+EXCLUSIVE: research TRUTH THEY DON'T WANT YOU TO KNOW,1,3,1,post_test_0041,worldnews,398,18,0.87,reuters.com,1633200619,train
+Experts discuss ai effects,0,0,0,post_test_0042,worldnews,797,145,0.62,nytimes.com,1637732572,train
+Analysis of tech outcomes,0,0,0,post_test_0043,politics,710,129,0.81,reuters.com,1613561753,train
+BREAKING: COMPANY CONSPIRACY EXPOSED!,1,3,1,post_test_0044,politics,949,189,0.79,nytimes.com,1628815098,train
+Research indicates covid developments,0,4,0,post_test_0045,news,390,124,0.64,reuters.com,1618680115,train
+ALERT: computer EMERGENCY,1,3,1,post_test_0046,politics,425,24,0.76,nytimes.com,1609796662,train
+SECRET: research HOAX UNCOVERED,1,3,1,post_test_0047,worldnews,308,25,0.91,bbc.com,1625268268,train
+BREAKING: GOVERNMENT CONSPIRACY EXPOSED!,1,2,1,post_test_0048,politics,391,90,0.69,nytimes.com,1635031908,train
+SHOCKING: treatment THREAT REVEALED,1,3,1,post_test_0049,politics,469,192,0.91,nytimes.com,1635092019,train
+SECRET: senate LIE UNCOVERED,1,2,1,post_test_0050,politics,433,124,0.76,bbc.com,1636465301,train
+SECRET: treatment HOAX UNCOVERED,1,1,1,post_test_0051,politics,186,185,0.66,bbc.com,1613202118,train
+Research indicates congress advances,0,0,0,post_test_0052,news,81,16,0.73,nytimes.com,1633216156,train
+Analysis of ai outcomes,0,0,0,post_test_0053,politics,829,128,0.62,bbc.com,1609489013,train
+Report on market changes,0,4,0,post_test_0054,politics,333,198,0.77,nytimes.com,1635395372,train
+Experts discuss vaccine consequences,0,5,0,post_test_0055,news,253,47,0.79,reuters.com,1614676013,train
+EXCLUSIVE: vaccine REALITY THEY DON'T WANT YOU TO KNOW,1,2,1,post_test_0056,politics,621,87,0.82,bbc.com,1630054196,train
+EXCLUSIVE: company TRUTH THEY DON'T WANT YOU TO KNOW,1,2,1,post_test_0057,politics,638,134,0.93,reuters.com,1624906151,train
+SECRET: stock LIE UNCOVERED,1,3,1,post_test_0058,politics,950,176,0.85,nytimes.com,1613452142,train
+Report on election changes,0,5,0,post_test_0059,worldnews,226,187,0.76,nytimes.com,1632738899,train
+Study shows research progress,0,0,0,post_test_0060,news,477,104,0.66,bbc.com,1614332214,train
+EXCLUSIVE: health TRUTH THEY DON'T WANT YOU TO KNOW,1,3,1,post_test_0061,news,648,31,0.86,reuters.com,1636968477,train
+SECRET: market DECEPTION UNCOVERED,1,1,1,post_test_0062,worldnews,228,17,0.66,bbc.com,1626781069,train
+Research indicates ai findings,0,5,0,post_test_0063,politics,745,162,0.87,bbc.com,1612657947,train
+ALERT: tech CRISIS,1,3,1,post_test_0064,politics,52,131,0.62,nytimes.com,1611344390,train
+Study shows treatment progress,0,5,0,post_test_0065,news,336,41,0.76,bbc.com,1635236733,train
+Analysis of internet outcomes,0,4,0,post_test_0066,politics,966,121,0.75,bbc.com,1639448086,train
+EXCLUSIVE: congress TRUTH THEY DON'T WANT YOU TO KNOW,1,2,1,post_test_0067,news,600,153,0.8,nytimes.com,1611112205,train
+Analysis of internet data,0,4,0,post_test_0068,news,353,60,0.72,nytimes.com,1630885708,train
+BREAKING: ELECTION COVER-UP EXPOSED!,1,2,1,post_test_0069,worldnews,9,48,0.89,nytimes.com,1631364152,train
+SECRET: trade DECEPTION UNCOVERED,1,2,1,post_test_0070,worldnews,726,71,0.75,bbc.com,1627136958,train
+SHOCKING: economy THREAT REVEALED,1,1,1,post_test_0071,politics,521,38,0.85,nytimes.com,1627594870,train
+SHOCKING: election DANGER REVEALED,1,3,1,post_test_0072,news,917,175,0.85,nytimes.com,1621459688,train
+Report on senate changes,0,4,0,post_test_0073,politics,432,155,0.63,nytimes.com,1631832543,train
+ALERT: trade WARNING,1,2,1,post_test_0074,news,520,24,0.67,bbc.com,1635907346,train
+SHOCKING: research THREAT REVEALED,1,1,1,post_test_0075,politics,236,109,0.92,nytimes.com,1640288573,test
+Report on internet trends,0,0,0,post_test_0076,worldnews,933,169,0.75,bbc.com,1620766114,test
+Experts discuss market consequences,0,0,0,post_test_0077,news,909,19,0.61,reuters.com,1632093657,test
+EXCLUSIVE: phone TRUTH THEY DON'T WANT YOU TO KNOW,1,3,1,post_test_0078,worldnews,141,85,0.94,nytimes.com,1633886957,test
+EXCLUSIVE: health REALITY THEY DON'T WANT YOU TO KNOW,1,2,1,post_test_0079,news,5,84,0.86,reuters.com,1633694563,test
+SHOCKING: congress THREAT REVEALED,1,1,1,post_test_0080,worldnews,280,185,0.87,bbc.com,1627764381,test
+BREAKING: SENATE CONSPIRACY EXPOSED!,1,2,1,post_test_0081,news,940,146,0.7,reuters.com,1609542776,test
+SHOCKING: covid RISK REVEALED,1,1,1,post_test_0082,politics,114,139,0.62,reuters.com,1630499327,test
+Research indicates company findings,0,0,0,post_test_0083,worldnews,863,177,0.64,reuters.com,1621842782,test
+Research indicates health findings,0,4,0,post_test_0084,politics,250,37,0.67,nytimes.com,1634884407,test
+Analysis of market results,0,0,0,post_test_0085,worldnews,300,40,0.64,reuters.com,1619680525,test
+Research indicates government advances,0,4,0,post_test_0086,politics,302,13,0.85,nytimes.com,1634221069,test
+BREAKING: RESEARCH SCANDAL EXPOSED!,1,1,1,post_test_0087,news,885,78,0.66,nytimes.com,1640637612,test
+Experts discuss stock effects,0,0,0,post_test_0088,worldnews,479,133,0.6,nytimes.com,1640648209,val
+SHOCKING: company THREAT REVEALED,1,3,1,post_test_0089,news,828,197,0.89,nytimes.com,1639981439,val
+Study shows senate progress,0,4,0,post_test_0090,worldnews,762,25,0.9,bbc.com,1626070011,val
+SHOCKING: ai DANGER REVEALED,1,3,1,post_test_0091,news,127,10,0.8,nytimes.com,1632617279,val
+Study shows vaccine benefits,0,5,0,post_test_0092,politics,358,125,0.6,nytimes.com,1626797059,val
